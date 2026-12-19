@@ -87,4 +87,8 @@ Os testes criam repositórios Git temporários. Os valores que parecem segredos 
 - É uma busca por padrões: acha o que é comum, não prova que não há nada. Leia o README e o código antes de publicar.
 - Não reescreve histórico. Se o histórico estiver sujo, a saída recomendada é um repositório novo com histórico curado.
 
+## Licença
+
+MIT, veja [LICENSE](LICENSE).
+
 Feito com o [Claude Code](https://claude.com/claude-code): as decisões e as regras são minhas, e o código foi escrito com a IA.
