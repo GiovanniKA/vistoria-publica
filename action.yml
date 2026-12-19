@@ -1,0 +1,16 @@
+name: Vistoria pública
+description: Confere se o repositório está pronto para ficar público (segredos, dados pessoais, histórico e qualidade).
+inputs:
+  falhar-em:
+    description: Gravidade mínima que reprova o job (alto, médio, baixo ou nunca).
+    default: alto
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@v5
+      with:
+        python-version: "3.13"
+    - shell: bash
+      env:
+        PYTHONPATH: ${{ github.action_path }}
+      run: python -m vistoria_publica "$GITHUB_WORKSPACE" --falhar-em "${{ inputs.falhar-em }}"

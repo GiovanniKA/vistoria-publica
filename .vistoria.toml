@@ -1,0 +1,4 @@
+# Configuração desta própria vistoria. Todas as chaves são opcionais.
+termos_proibidos = []
+emails_permitidos = []
+ignorar = []
