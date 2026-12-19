@@ -1,0 +1,17 @@
+[project]
+name = "vistoria-publica"
+version = "0.1.0"
+description = "Confere se um repositório Git está pronto para ficar público: segredos, dados pessoais, histórico e qualidade."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+vistoria-publica = "vistoria_publica.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["vistoria_publica"]
