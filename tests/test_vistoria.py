@@ -114,7 +114,7 @@ class DadosPessoais(Base):
 
     def test_caminho_pessoal_mas_nao_o_generico(self):
         r = self.novo()
-        r.arquivo("a.sh", "cd /Users/joao/projetos\ncd /Users/usuario/projetos\n")
+        r.arquivo("a.sh", "cd /Users/joao/projetos\ncd /Users/usuario/projetos\ncd /home/teste/x\n")
         r.commit("Script")
         achados = [a for a in r.achados() if a.regra.id == "caminho-pessoal"]
         self.assertEqual([a.trecho for a in achados], ["/Users/joao"])

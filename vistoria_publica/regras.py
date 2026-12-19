@@ -50,7 +50,7 @@ PADROES_LINHA = [
     _p(_r("telefone", MEDIO, "Telefone", "Troque por um número inventado ou tire o trecho."),
        r"(?<![\d.])(?:(?:\+55\s?)?\(\d{2}\)\s?9?\d{4}-\d{4}|\+55\s?\d{2}\s?9?\d{4}-?\d{4})(?!\d)"),
     _p(_r("caminho-pessoal", MEDIO, "Caminho da sua pasta pessoal", "Troque por um caminho genérico, como /Users/usuario."),
-       r"/Users/(?!Shared\b|usuario\b|user\b|name\b|nome\b|exemplo\b|you\b|runner\b)[A-Za-z0-9._-]+|/home/(?!runner\b|user\b|usuario\b|vscode\b)[a-z_][a-z0-9_-]*|[A-Za-z]:\\Users\\(?!Public\b)[^\\\s]+"),
+       r"/Users/(?!Shared\b|usuario\b|user\b|name\b|nome\b|exemplo\b|teste\b|you\b|runner\b)[A-Za-z0-9._-]+|/home/(?!runner\b|user\b|usuario\b|teste\b|vscode\b)[a-z_][a-z0-9_-]*|[A-Za-z]:\\Users\\(?!Public\b)[^\\\s]+"),
 ]
 
 EMAILS_SEMPRE_OK = {"git@github.com"}
