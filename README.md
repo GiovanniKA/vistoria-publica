@@ -37,7 +37,7 @@ vistoria-publica
 |---|---|
 | `--sem-historico` | olha só os arquivos atuais (mais rápido) |
 | `--formato json` | saída para outros programas |
-| `--falhar-em alto\|médio\|baixo\|nunca` | gravidade que faz o comando terminar com erro (padrão: alto) |
+| `--falhar-em alto\|medio\|baixo\|nunca` | gravidade que faz o comando terminar com erro (padrão: alto) |
 | `--config arquivo` | outra configuração (padrão: `.vistoria.toml` do repositório) |
 
 ### Bloquear o push

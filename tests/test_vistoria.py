@@ -209,6 +209,7 @@ class Comando(Base):
         self.assertIn("ALTO", texto)
         self.assertNotIn(TOKEN, texto)
         self.assertEqual(self.rodar(str(r.dir), "--falhar-em", "nunca")[0], 0)
+        self.assertEqual(self.rodar(str(self.novo().dir), "--falhar-em", "medio")[0], 0)
         self.assertEqual(self.rodar("/nao/existe")[0], 2)
 
     def test_formato_json_e_configuracao_do_repositorio(self):

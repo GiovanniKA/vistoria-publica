@@ -56,6 +56,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--formato", choices=["texto", "json"], default="texto")
     ap.add_argument("--sem-historico", action="store_true", help="olha só os arquivos atuais")
     ap.add_argument("--falhar-em", choices=["alto", "médio", "baixo", "nunca"], default="alto",
+                    type=lambda s: "médio" if s == "medio" else s,
                     help="gravidade mínima que faz o comando terminar com erro (padrão: alto)")
     args = ap.parse_args(argv)
 
